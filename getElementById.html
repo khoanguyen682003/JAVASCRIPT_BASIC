@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="">Lớp</label>
+    <input type="text" id="lop-input"><br>
+    <label for="">Môn học</label>
+    <input type="text" id="monhoc-input"><br>
+    <label for="">Giảng viên hướng dẫn</label>
+    <input type="text" id="gvhd-input"><br>
+    <button onclick="thongtin()">Hiển thị</button>
+
+    <h1>Lớp: <span id="lop"></span></h1>
+    <h2>Môn học: <span id="monhoc"></span></h2>
+    <h3>GVHD: <span id="gvhd"></span></h3>
+    <!-- Code Javascript -->
+    <script>
+        function thongtin() {
+        var lop = document.getElementById("lop-input").value
+        var monhoc = document.getElementById("monhoc-input").value
+        var gvhd = document.getElementById("gvhd-input").value
+        document.getElementById("lop").innerHTML=lop
+        document.getElementById("monhoc").innerHTML=monhoc
+        document.getElementById("gvhd").innerHTML=gvhd
+        }
+     </script>
+</body>
+</html>
+

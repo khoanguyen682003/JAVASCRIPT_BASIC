@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .boxcenter {
+            width: 100%;
+            margin: 0 auto;
+        }
+        .circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin: 1%;
+            display: inline-block;
+        }
+        .red {
+            background-color: red;
+        }
+        .yellow {
+            background-color: yellow;
+        }
+        .green {
+            background-color: green;
+        }
+    </style>
+    <div class="boxcenter">
+        <div class="circle red" onclick="change(1)"></div>
+        <div class="circle yellow" onclick="change(2)"></div>
+        <div class="circle green" onclick="change(3)"></div>
+        <button onclick="change(4)">L</button>
+        <button onclick="change(5)">XL</button>
+        <button onclick="change(6)">XXL</button>
+        <button onclick="change(7)">Reset</button>
+        <div class="circle red" id="circle"></div>
+    </div>
+    <script>
+        function change(x) {
+            var cir = document.getElementById('circle')
+            switch(x) {
+                case 1:
+                    alert('Bạn đang chọn '+x)
+                    cir.style.backgroundColor = 'red'
+                    break
+                case 2:
+                    alert('Bạn đang chọn '+x)
+                    cir.style.backgroundColor = 'yellow'
+                    break
+                case 3:
+                    alert('Bạn đang chọn '+x)
+                    cir.style.backgroundColor = 'green'
+                    break
+                case 4:
+                    alert('Bạn đang chọn '+x)
+                    cir.style.width = '100px'
+                    cir.style.height = '100px'
+                    cir.style.borderRadius = '50%'
+                    break
+                case 5:
+                    alert('Bạn đang chọn '+x)
+                    cir.style.width = '200px'
+                    cir.style.height = '200px'
+                    cir.style.borderRadius = '50%'
+                    break
+                case 6:
+                    alert('Bạn đang chọn '+x)
+                    cir.style.width = '300px'
+                    cir.style.height = '300px'
+                    cir.style.borderRadius = '50%'
+                    break
+                case 7:
+                    alert('Bạn đang chọn '+x)
+                    // Xóa tất cả các lớp CSS
+                    cir.className = "";
+                    // Xóa các thuộc tính CSS inline
+                    cir.removeAttribute("style");
+                    break
+                default:
+                    break
+            }
+        }
+    </script>
+</body>
+</html>

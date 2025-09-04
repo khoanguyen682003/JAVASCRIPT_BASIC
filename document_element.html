@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading">HTML DOM</h1>
+    <p class="hello">HELLO GUYS !</p>
+    <p class="hello">HELLO GUYS !</p>
+    <p class="hello">HELLO GUYS !</p>
+    <script>
+        var heading = document.getElementById('heading')
+        console.log([heading])
+        var hello = document.getElementsByClassName('hello')
+        console.log([hello])
+    </script>
+    <p>    kiểm tra trong dev tool -> console, sẽ hiện ra list dài thòng các thuộc tính trong thẻ    </p>
+</body>
+</html>

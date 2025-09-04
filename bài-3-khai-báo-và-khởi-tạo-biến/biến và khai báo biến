@@ -1,0 +1,6 @@
+- Khái niệm: biến là 1 ô nhớ trong bộ nhớ được đặt tên và sử dụng để lưu trữ giá trị
+- 3 từ khoá khai báo biến:
+    + var: từ khoá khai báo biến trướC ES6
+    + từ khoá khai báo biến được giới thiệu từ ES6
+    + const: khai báo hằng số: biến không thể thay đổi gá trị sau khi đã được gán
+    

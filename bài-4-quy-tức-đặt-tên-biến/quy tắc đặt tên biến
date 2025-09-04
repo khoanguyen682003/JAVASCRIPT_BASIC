@@ -1,0 +1,4 @@
+- Tên biến có thể bắt đầu bằng chưx cái, dấu gạch dưới _ hoặc dấu $
+- javascript  pbaiaehn ẹt chữ hoa và chữ thường, nên age và Age là hai biến khác nhau
+- không trùng với các từ khoá có sẵn trong Javascript như: var, let, const, if, else, for, while, ... làm tên biến
+- chữ cái đầu của từ thứ 2 viết Hoa, còn lại viết thường

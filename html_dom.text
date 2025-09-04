@@ -1,0 +1,18 @@
+HTML DOM (Document Object Model - mô hình tài liệu hướng đối tượng)
+1) sau khi mà trang web được tải, trình duyệt sẽ dịch trang web thành 1 DOM. DOM mà trang web tạo ra có dạng cây
+2) 3 THÀNH PHẦN: element, attribute, text 
+3) mỗi 1 ô vuông trong cây DOM  gọi là Node
+4) Sử dụng javascript, chúng ta có thể nhận, thêm, xoá,thay đổi các thành phần đấy
+5) tiêu chuẩn w3c (www consotium)
+HTML DOM và DOM API là gì?
+1) API - Application Programming Interface: 1 ứng dụng mở con đường cho ứng dụng khác nhìn thấy và giao tiếp được
+2)  DOM chính là WEB API - web api tồn tại trên môi trường chạy web . api là một đối tượng trong 1 trang web
+Chi tiết về DOM:
+1) Document: đối tượng , biến đứng đầu, đại diện cho toàn bọ website, đọc trang web lưu vào đi qua nó trước khi truy cập vào element, attribute, text. tích hợp sẵn vào api
+2) đối tượng document đã tích hợp sẵn vào web api
+Các element thường dùng: 1 và 4 trả về trực tiếp element
+1) getElementById: 
+2) getElementByClassName
+3) getElementSelector
+4) querySelector
+5) querSelectorAll
